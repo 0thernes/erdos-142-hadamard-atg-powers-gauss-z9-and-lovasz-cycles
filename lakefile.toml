@@ -1,0 +1,13 @@
+name = "erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles"
+version = "1.0.0"
+defaultTargets = ["Wave7Crowns", "VerifyAxioms"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "Wave7Crowns"
+
+[[lean_lib]]
+name = "VerifyAxioms"

@@ -1,0 +1,45 @@
+name: Wave-7 Sovereign Suite Lean 4 & Exact Oracle CI
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and pinned Lean 4.36.0 toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+
+      - name: Build Wave7Crowns and VerifyAxioms (strict zero warnings)
+        run: lake build
+
+      - name: Independent kernel verification (leanchecker --fresh)
+        run: lake env leanchecker --fresh Wave7Crowns
+
+      - name: Run full #print axioms audit and compare against committed transcript
+        run: |
+          lake env lean VerifyAxioms.lean > /tmp/ci_verify_axioms_output.txt
+          diff -u verify_axioms_output.txt /tmp/ci_verify_axioms_output.txt
+
+      - name: Run zero-float exact-integer Python oracle and 5/5 negative tamper tests
+        run: python3 scripts/verify_wave7.py
+
+      - name: Verify README axiom envelope and hygiene guard
+        run: python3 scripts/check_readme_axioms.py
+
+      - name: Verify SHA-256 checksum manifest (if present)
+        run: |
+          if [ -f CHECKSUMS.sha256 ]; then
+            sha256sum -c CHECKSUMS.sha256
+          fi

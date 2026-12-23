@@ -1,0 +1,100 @@
+'Wave7Crowns.QRat.bernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.am_gm_qrat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.QS5.heron5_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.QS5.nonneg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.QS5.nonneg_ofQRat_mp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.HadamardATG.detQ_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.HadamardATG.detQ_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.HadamardATG.hadamard_det_sq_le_prod_row_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.HadamardATG.hadamard_frob_amgm_all_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.HadamardATG.tao_slice_rank_diag_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.HadamardATG.cwTensor3_all_three_cuts_full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.HadamardATG.ZSqrt2.quad_trace_two_error_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPowersEnergy.wigert_ramanujan_all_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPowersEnergy.power_diff_rep_le_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPowersEnergy.all_powers_energy_near_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.AllPowersEnergy.sumset_mul_energy_ge_pow4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPowersEnergy.congruum_three_squares_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPowersEnergy.squares_in_ap_Q5_ge_4' does not depend on any axioms
+'Wave7Crowns.AllPowersEnergy.squares_in_ap_Q8_ge_5' does not depend on any axioms
+'Wave7Crowns.AllPowersEnergy.rudin_energy_to_count_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.GaussBiasRank.cycIntVal_sq_le_galoisEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.GaussBiasRank.linear_expSum_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.GaussBiasRank.gauss_sum_sq_eq_card_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.GaussBiasRank.cubic_hessian_bias_kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.GaussBiasRank.renyi2_subspace_conditioning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.GaussBiasRank.linear_vs_quadratic_codim_collapse' depends on axioms: [propext, Quot.sound]
+'Wave7Crowns.GaussBiasRank.linear_vs_quadratic_codim_unbounded' depends on axioms: [propext, Quot.sound]
+'Wave7Crowns.GaussBiasRank.m03_quadratic_spreadness_4ap_reduction_ONLY' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.all_prime_carry_poly_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.carry3_explicit_formula' does not depend on any axioms
+'Wave7Crowns.AllPrimeP2SliceRank.fp_kernel_large_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.fp_diag_le_slice_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.ind1_hasWeightedDeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.petrov_pohoata_all_prime_p2_slice_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.weighted_count_chernoff_qrat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.r3_z9_all_n_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.r3_z25_all_n_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.r3_z49_all_n_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.r3_coset_lifting_all_mt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.r3_z9t_all_n_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.AllPrimeP2SliceRank.r3_z9_1d_exact' does not depend on any axioms
+'Wave7Crowns.AllPrimeP2SliceRank.r3_z8_1d_exact' does not depend on any axioms
+'Wave7Crowns.AllPrimeP2SliceRank.r4_z8_1d_exact' does not depend on any axioms
+'Wave7Crowns.AllPrimeP2SliceRank.r4_z9_1d_exact' does not depend on any axioms
+'Wave7Crowns.strongProd_indep_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_upper_all_d_qrat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.regular_sos_to_lovasz_qrat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_upper_all_d_qs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_c5_upper_all_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.balanced_binary_cn_D_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c5_lower_all_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_c5_shannon_capacity_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c9_3_lower_81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c17_4_lower_4913' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.cyclic_cholesky_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_odd_cycle_all_d_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_c7_upper_all_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_c9_upper_all_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_c11_upper_all_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_c13_upper_all_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.lovasz_c15_upper_all_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c7_5_lower_343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c7_4_lower_105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c11_3_lower_148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c13_3_lower_247' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.c15_3_lower_381' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.low_odd_cycles_complete_sandwich_C5_to_C15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.Controls.control_p1_hadamard_equality_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.Controls.control_p1_hadamard_strict_nonorthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.Controls.control_p1_cw_separation_d4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.Controls.control_p2_wigert_nontrivial_t2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.Controls.control_p2_congruum_nonvacuous' does not depend on any axioms
+'Wave7Crowns.Controls.control_p2_negative_non_power_high_energy' does not depend on any axioms
+'Wave7Crowns.Controls.control_p3_gauss_sum_nondegenerate_f3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.Controls.control_p3_gauss_sum_degenerate_f3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.Controls.control_p3_m03_reduction_nonvacuous_and_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.Controls.control_p4_p2_strictly_beats_eg_coset_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave7Crowns.Controls.control_p4_1d_adversarial_sharpness' does not depend on any axioms
+'Wave7Crowns.Controls.control_p5_c5_1d_exact_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave7Crowns.Controls.control_p5_low_odd_cycles_strict_sandwiches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
