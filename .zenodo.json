@@ -1,0 +1,37 @@
+{
+  "title": "Hadamard-ATG Rigidity, All-Powers Additive Energy, Cyclotomic Gauss Bias-Rank, All-Prime (Z/p^2 Z)^n Slice Rank, and Lovasz Odd-Cycle Sandwiches in Zero-Mathlib Lean 4",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-23",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "description": "Zero-Mathlib Lean 4.36.0 five-pillar sovereign suite (9 Lean files, 12,109 lines, 327 public theorems, 80/80 audited declarations strictly within [propext, Classical.choice, Quot.sound], 13 constructive non-vacuity and adversarial negative controls, Ubuntu CI #51447931604 SUCCESS, DigiCert RFC 3161 TSA 719b60d1, SWH swh:1:snp:1cf36732, 8-page 0-warning 0.00-pt AMS-LaTeX monograph) uniting five zero-overlap pillars surrounding Erdos Problem #142 (R351-R355): (1) constructive all-s Hadamard determinant (det A)^2 <= prod ||A_i||^2 and Frobenius-AM-GM s^s (det A)^2 <= (||A||_F^2)^s over QRat, all-d Tao diagonal slice rank, all-d >= 2 Coppersmith-Winograd slice-rank <= 3 vs full-rank 3-cut (det = 1) separation, and Z[sqrt(2)] trace two-error split; (2) constructive all-t >= 1 effective Wigert-Ramanujan tau(n)^t <= ((2t)^t)^(2^t) n, unconditional zero-abc all-d >= 2 powers additive energy (E(S) - |S|^2)^t <= ((2t)^t)^(2^t) M^d |S|^(2t), Cauchy-Schwarz energy-sumset, congruum, and Rudin bridge; (3) exact all-odd-prime cyclotomic Z[zeta_p] Gauss-sum analytic-rank law galoisEnergy(S_M) = (p-1) p^n |ker(M+M^T)|, cubic Hessian bias-kernel bound, Renyi-2 subspace conditioning, linear-vs-quadratic codimension collapse, and explicitly tagged REDUCTION_ONLY M03 quadratic-spreadness bridge with non-vacuity and necessity controls; (4) all-prime Fermat-quotient carry polynomial identity, constructive RREF Tao slice rank over F_p, unconditional all-odd-prime Petrov-Pohoata/Speyer bound |A| <= 3 N_{p^2}(n) on (Z/p^2 Z)^n, explicit rational all-n Chernoff crowns strictly beating Ellenberg-Gijswijt coset unions (7.847^n on (Z/9Z)^n, 21.33^n on (Z/25Z)^n, 41.53^n on (Z/49Z)^n, and universal (Z/(9t)Z)^n lift), plus 4 pure-kernel 1D extremals (4, 4, 5, 6); (5) eigenvalue-free SOS-kernel Lovasz Kronecker-telescoping engine over QRat and QS5 = Q(sqrt(5)), first zero-Mathlib Lean 4 proof of Lovasz (1979) exact Theta(C_5) = sqrt(5) (alpha(C_5^d)^2 <= 5^d all d, alpha(C_5^(2m)) >= 5^m all m), universal balanced-binary theorem alpha(C_n^D) >= n^(D-1) (all D >= 1, n >= 2^D), and sparse cyclic-Cholesky all-d Lovasz upper bounds paired with pure-kernel sharp lower bounds sandwiching all five open low odd cycles C_7 (343^(1/5) .. 385/116), C_9 (81^(1/3) .. 423/97), C_11 (148^(1/3) .. 264/49), C_13 (247^(1/3) .. 442/69), and C_15 (381^(1/3) .. 675/91). AI-assisted independent research; not externally peer reviewed.",
+  "keywords": [
+    "Erdős Problem #142",
+    "progression-free sets",
+    "additive combinatorics",
+    "Lean 4",
+    "formal verification",
+    "0thernes 0TH-2026-103"
+  ],
+  "notes": "Master Research Archive ID: 0TH-2026-103 (https://github.com/0thernes/0thernes-research-archive). Independent research preprint; not externally peer reviewed; AI-assisted under human direction.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles/releases/tag/v1.0.0",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://archive.softwareheritage.org/swh:1:snp:1cf36732f262992063b633286a57a6e900b043b5",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}
